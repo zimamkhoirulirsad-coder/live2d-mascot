@@ -1,0 +1,360 @@
+{
+  "schema": 2,
+  "modelName": "esum-slime-wip",
+  "version": "0.1.0-wip",
+  "headPivot": [
+    432,
+    305
+  ],
+  "neckPivot": [
+    432,
+    325
+  ],
+  "eyeLCenter": [
+    471,
+    240
+  ],
+  "eyeRCenter": [
+    393,
+    240
+  ],
+  "mouthCenter": [
+    432,
+    272
+  ],
+  "bust": false,
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432,
+        160
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/esum-slime/parts/back_hair.png",
+      "bounds": {
+        "x": 227,
+        "y": 99,
+        "w": 413,
+        "h": 562
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        358,
+        360
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/esum-slime/parts/arm_R.png",
+      "bounds": {
+        "x": 175,
+        "y": 332,
+        "w": 203,
+        "h": 315
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        506,
+        360
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/esum-slime/parts/arm_L.png",
+      "bounds": {
+        "x": 490,
+        "y": 332,
+        "w": 203,
+        "h": 315
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body Inner",
+      "nameZh": "身体",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        432,
+        560
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/esum-slime/parts/body_inner.png",
+      "bounds": {
+        "x": 318,
+        "y": 276,
+        "w": 231,
+        "h": 844
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸部底色",
+      "group": "head",
+      "zIndex": 4,
+      "pivot": [
+        432,
+        240
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/esum-slime/parts/face_base.png",
+      "bounds": {
+        "x": 357,
+        "y": 119,
+        "w": 154,
+        "h": 184
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "Nose",
+      "nameZh": "鼻子",
+      "group": "face",
+      "zIndex": 5,
+      "pivot": [
+        432,
+        256
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/esum-slime/parts/nose.png",
+      "bounds": {
+        "x": 431,
+        "y": 254,
+        "w": 6,
+        "h": 7
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera",
+      "nameZh": "右眼白",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        393,
+        240
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/esum-slime/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 381,
+        "y": 222,
+        "w": 39,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera",
+      "nameZh": "左眼白",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        471,
+        240
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/esum-slime/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 448,
+        "y": 222,
+        "w": 39,
+        "h": 31
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Mouth Closed",
+      "nameZh": "闭嘴",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        432,
+        272
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/esum-slime/parts/mouth_closed.png",
+      "bounds": {
+        "x": 419,
+        "y": 269,
+        "w": 30,
+        "h": 11
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Brow",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        393,
+        206
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/esum-slime/parts/brow_R.png",
+      "bounds": {
+        "x": 377,
+        "y": 195,
+        "w": 39,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Brow",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        471,
+        206
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/esum-slime/parts/brow_L.png",
+      "bounds": {
+        "x": 452,
+        "y": 195,
+        "w": 39,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair",
+      "nameZh": "右侧发",
+      "group": "hair",
+      "zIndex": 11,
+      "pivot": [
+        365,
+        190
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/esum-slime/parts/hair_side_R.png",
+      "bounds": {
+        "x": 346,
+        "y": 120,
+        "w": 65,
+        "h": 432
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair",
+      "nameZh": "左侧发",
+      "group": "hair",
+      "zIndex": 12,
+      "pivot": [
+        499,
+        190
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/esum-slime/parts/hair_side_L.png",
+      "bounds": {
+        "x": 457,
+        "y": 120,
+        "w": 64,
+        "h": 432
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs",
+      "nameZh": "前刘海",
+      "group": "hair",
+      "zIndex": 13,
+      "pivot": [
+        432,
+        160
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/esum-slime/parts/hair_bangs.png",
+      "bounds": {
+        "x": 338,
+        "y": 79,
+        "w": 192,
+        "h": 191
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "prop_hat_slime",
+      "name": "Head Slime",
+      "nameZh": "头顶史莱姆",
+      "group": "accessory",
+      "zIndex": 14,
+      "pivot": [
+        434,
+        112
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/esum-slime/parts/prop_hat_slime.png",
+      "bounds": {
+        "x": 391,
+        "y": 48,
+        "w": 88,
+        "h": 74
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

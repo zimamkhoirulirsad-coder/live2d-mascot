@@ -46,7 +46,7 @@ export function sourceArchive(): Plugin {
     apply: 'build',
     config() {
       // A downloaded single-character project must not publish its user's source.
-      if (!existsSync(readme)) return;
+      if (!existsSync(readme) || !existsSync('src/characters/langcore/pack.json')) return;
       instructions = readFileSync(readme, 'utf8');
       const entries: Zippable = {};
       const prefix = 'langcore-live2d-studio/';

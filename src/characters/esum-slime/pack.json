@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "esum-slime",
+  "creator": { "name": "Zimam" },
+  "order": 99,
+  "accent": "#5EEAD4",
+  "assetBase": "./characters/esum-slime",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 8
+    }
+  },
+  "license": "All-Rights-Reserved",
+  "i18n": {
+    "zh-CN": {
+      "name": "Esum",
+      "studioTitle": "Esum Studio",
+      "tagline": "史莱姆吉祥物 · WIP 预览",
+      "featureHint": "薄荷长发、头顶半透明史莱姆与奶油连帽衫（部分图层制作中）",
+      "keywords": "esum slime 史莱姆 薄荷 吉祥物 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Esum",
+      "studioTitle": "Esum Studio",
+      "tagline": "史萊姆吉祥物 · WIP 預覽",
+      "featureHint": "薄荷長髮、頭頂半透明史萊姆與奶油連帽衫（部分圖層製作中）",
+      "keywords": "esum slime 史萊姆 薄荷 吉祥物 換角色 switch character"
+    },
+    "en": {
+      "name": "Esum",
+      "studioTitle": "Esum Studio",
+      "tagline": "Slime Mascot · WIP Preview",
+      "featureHint": "Mint hair, translucent head slime & cream hoodie (WIP decomposition)",
+      "keywords": "esum slime mascot mint hoodie skirt switch character"
+    },
+    "ja": {
+      "name": "Esum",
+      "studioTitle": "Esum Studio",
+      "tagline": "スライムマスコット · WIP",
+      "featureHint": "ミントロングヘア・頭のスライム・クリームパーカー（制作中）",
+      "keywords": "esum スライム マスコット ミント キャラ切替"
+    },
+    "ko": {
+      "name": "Esum",
+      "studioTitle": "Esum Studio",
+      "tagline": "슬라임 마스코트 · WIP",
+      "featureHint": "민트 롱헤어, 머리 위 슬라임 & 크림 후디 (작업 중)",
+      "keywords": "esum 슬라임 마스코트 민트 후디 캐릭터 전환"
+    }
+  }
+}

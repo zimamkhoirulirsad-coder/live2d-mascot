@@ -63,7 +63,6 @@ import { useI18n } from '../i18n/translations';
 import { Head9AxisToggle, LayerEditor, PhysicsEditor } from './StudioEditors';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { BrandLink } from './BrandLinkWithGuide';
-import { WorkshopShelf } from './WorkshopShelf';
 
 export type MobileSheetId =
   | 'expr'
@@ -411,19 +410,15 @@ export const MobileStudioChrome: React.FC<MobileStudioChromeProps> = React.memo(
         )}
       </div>
 
-      {!activeSheet && !auxiliaryOpen && !holoCardOpen && (
-        <WorkshopShelf placement="mobile" />
-      )}
-
       {/* 3. Quick Floating Mode Switcher Pill (visible when no bottom sheet is open) */}
       {!activeSheet && !auxiliaryOpen && (
         <div
           data-tour="hud"
-          className="mobile-modes pointer-events-auto fixed left-1/2 -translate-x-1/2 z-20 flex items-center gap-1.5"
+          className="mobile-modes pointer-events-auto fixed left-1/2 -translate-x-1/2 z-20 flex items-center gap-1.5 max-w-[calc(100vw-16px)]"
           style={{ bottom: 'calc(max(10px, env(safe-area-inset-bottom)) + 68px)' }}
         >
           <div
-            className="flex items-center p-1 rounded-full hig-material gap-0.5"
+            className="flex items-center p-1 rounded-full hig-material gap-0.5 min-w-0 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
             role="group"
             aria-label={t.trackingMode}
           >
@@ -496,7 +491,7 @@ export const MobileStudioChrome: React.FC<MobileStudioChromeProps> = React.memo(
           className="studio-sheet pointer-events-auto fixed left-2.5 right-2.5 z-25 rounded-[22px] hig-material-elevated mobile-sheet-enter flex flex-col overflow-hidden"
           style={{
             bottom: 'calc(max(10px, env(safe-area-inset-bottom)) + 66px)',
-            maxHeight: '42dvh',
+            maxHeight: 'clamp(180px, 44dvh, calc(100dvh - 140px))',
           }}
         >
           {/* Apple HIG Grab Handle + Sheet Header (swipe down to dismiss) */}

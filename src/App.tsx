@@ -117,10 +117,10 @@ import {
 import { MusicPlayerBar } from './components/MusicPlayerBar';
 import { TrackingDock } from './components/TrackingDock';
 import { InspectorPanel, type InspectorTab } from './components/InspectorPanel';
+import { InstantGeneratorModal } from './components/InstantGeneratorModal';
 import type { HeadAngles } from './components/headDirections';
 import { MiniStagePipView } from './components/MiniStagePipView';
 import { MobileStudioChrome, type MobileSheetId } from './components/MobileStudioChrome';
-import { WorkshopShelf } from './components/WorkshopShelf';
 import { itemSlug } from './sarCard/sarPresets';
 import { CommandPalette } from './components/CommandPalette';
 import { CubismExportDialog, type CubismExportSummary } from './components/CubismExportDialog';
@@ -576,6 +576,7 @@ export function App() {
   const [commandPaletteOpen, setCommandPaletteOpen] = useState<boolean>(false);
   const [shortcutsOpen, setShortcutsOpen] = useState<boolean>(false);
   const [privacyConfirmOpen, setPrivacyConfirmOpen] = useState<boolean>(false);
+  const [instantGenOpen, setInstantGenOpen] = useState<boolean>(false);
   const [theme, setTheme] = useState<'light' | 'dark'>('light');
   const [manifest, setManifest] = useState<RigManifest | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -5431,8 +5432,6 @@ export function App() {
                 onExportCubism={handleExportCubism}
                 cubismExportBusy={cubismExportBusy}
               />
-
-              <WorkshopShelf placement="desktop" />
             </>
           )}
         </>
@@ -6399,6 +6398,25 @@ export function App() {
           )}
         </div>
       )}
+      {!isObsMode && !holoCardOpen && !chromeHidden && (
+        <button
+          type="button"
+          onClick={() => setInstantGenOpen(true)}
+          aria-label="Instant Live2D Generator"
+          className="md3-interactive fixed z-30 h-10 px-3.5 rounded-full hig-material-elevated flex items-center gap-1.5 text-xs font-semibold cursor-pointer"
+          style={{
+            left: isMobile ? '10px' : '16px',
+            bottom: isMobile
+              ? 'calc(max(10px, env(safe-area-inset-bottom)) + 120px)'
+              : '16px',
+            color: 'var(--md-sys-color-primary)',
+          }}
+        >
+          <Sparkles className="w-3.5 h-3.5" />
+          <span>Create</span>
+        </button>
+      )}
+      <InstantGeneratorModal open={instantGenOpen} onClose={() => setInstantGenOpen(false)} />
       {/* Document Picture-in-Picture Mini Stage Portal */}
       {pipWindow &&
         !pipWindow.closed &&
